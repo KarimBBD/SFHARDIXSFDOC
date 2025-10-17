@@ -1,0 +1,6 @@
+projectName: sfdocgen
+developmentBranch: main
+autoCleanTypes:
+  - destructivechanges
+  - flowPositions
+  - minimizeProfiles

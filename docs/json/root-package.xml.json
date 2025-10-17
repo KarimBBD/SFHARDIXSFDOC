@@ -1,0 +1,66 @@
+[
+  {
+    "text": " Apex Class (all)",
+    "icon": "fa-solid fa-folder icon-warning",
+    "a_attr": {
+      "href": null
+    },
+    "children": []
+  },
+  {
+    "text": " Apex Component (all)",
+    "icon": "fa-solid fa-folder icon-warning",
+    "a_attr": {
+      "href": null
+    },
+    "children": []
+  },
+  {
+    "text": " Apex Page (all)",
+    "icon": "fa-solid fa-folder icon-warning",
+    "a_attr": {
+      "href": null
+    },
+    "children": []
+  },
+  {
+    "text": " Apex Test Suite (all)",
+    "icon": "fa-solid fa-folder icon-warning",
+    "a_attr": {
+      "href": null
+    },
+    "children": []
+  },
+  {
+    "text": " Apex Trigger (all)",
+    "icon": "fa-solid fa-folder icon-warning",
+    "a_attr": {
+      "href": null
+    },
+    "children": []
+  },
+  {
+    "text": " Aura Definition Bundle (all)",
+    "icon": "fa-solid fa-folder icon-warning",
+    "a_attr": {
+      "href": null
+    },
+    "children": []
+  },
+  {
+    "text": " Lightning Component Bundle (all)",
+    "icon": "fa-solid fa-folder icon-warning",
+    "a_attr": {
+      "href": null
+    },
+    "children": []
+  },
+  {
+    "text": " Static Resource (all)",
+    "icon": "fa-solid fa-folder icon-warning",
+    "a_attr": {
+      "href": null
+    },
+    "children": []
+  }
+]
